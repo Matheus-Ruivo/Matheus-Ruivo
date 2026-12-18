@@ -66,7 +66,6 @@ const matheus = {
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=matheusruivo&theme=tokyonight&border_radius=12" alt="GitHub Streak"/>
 </div>
 
----
 
 
 <!-- Footer wave -->
