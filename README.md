@@ -58,8 +58,8 @@ const matheus = {
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=matheusruivo&show_icons=true&theme=tokyonight&include_all_commits=true&border_radius=12&cache_seconds=1800" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheusruivo&layout=compact&langs_count=8&theme=tokyonight&border_radius=12&cache_seconds=1800" alt="Top Languages" />
+  <img height="180em" src="https://github-readme-stats-two-orcin-69.vercel.app?username=matheusruivo&show_icons=true&theme=tokyonight&include_all_commits=true&border_radius=12&cache_seconds=1800" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats-two-orcin-69.vercel.app?username=matheusruivo&layout=compact&langs_count=8&theme=tokyonight&border_radius=12&cache_seconds=1800" alt="Top Languages" />
 </div>
 
 <div align="center">
