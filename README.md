@@ -68,21 +68,6 @@ const matheus = {
 
 ---
 
-## 🏆 Troféus GitHub
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=matheusruivo&theme=tokyonight&no-frame=true&no-bg=false&margin-w=8&row=1" alt="GitHub Trophies"/>
-</div>
-
----
-
-## 🌊 Atividade
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=matheusruivo&theme=tokyo-night&bg_color=1a1b27&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
-</div>
-
----
 
 <!-- Footer wave -->
 <div align="center">
