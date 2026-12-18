@@ -55,7 +55,6 @@ const matheus = {
 
 ---
 
-## 📊 GitHub Stats
 
 ## 📊 GitHub Stats
 
@@ -64,9 +63,6 @@ const matheus = {
   <img height="180em" src="https://github-readme-stats-two-orcin-69.vercel.app/api/top-langs/?username=matheusruivo&layout=compact&langs_count=8&theme=tokyonight&border_radius=12&cache_seconds=1800" alt="Top Languages" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=matheusruivo&theme=tokyonight&border_radius=12" alt="GitHub Streak" />
-</div>
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=matheusruivo&theme=tokyonight&border_radius=12" alt="GitHub Streak" />
